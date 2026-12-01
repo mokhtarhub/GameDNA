@@ -1,0 +1,8 @@
+{
+  "adsense": {
+    "client": "ca-pub-0000000000000000",
+    "slots": { "top": "1111111111", "below": "2222222222", "article": "" },
+    "h5_games": { "enabled": true, "test_mode": true, "rewarded": true, "break_every": 3 }
+  },
+  "other": { "article": "<div style=\"padding:20px;border:2px dashed #999\">OTHER NETWORK BANNER CODE HERE</div>" }
+}

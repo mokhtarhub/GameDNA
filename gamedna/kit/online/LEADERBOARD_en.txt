@@ -1,0 +1,26 @@
+Online leaderboard (free, on your own Google account)
+=====================================================
+Everyone who plays sees the top 10 scores, saved in a Google Sheet you own.
+Set it up once; the same link works for all your games.
+
+1) Open sheets.new (or Google Sheets -> Blank) and name it, e.g. Game Scores.
+2) Top menu: Extensions -> Apps Script.
+3) Delete all the code on the page, open leaderboard.gs in a text editor -> copy everything and paste it.
+4) Click the save icon 💾 (or Ctrl+S).
+5) Top right: Deploy -> New deployment.
+6) Next to "Select type" click the gear ⚙ -> Web app.
+7) Choose:
+     Execute as: Me
+     Who has access: Anyone
+   -> Deploy.
+8) It asks for permission: Authorize access -> pick your account.
+   If you see "Google hasn't verified this app": click Advanced -> Go to ... (unsafe) -> Allow.
+   (That's normal: it's your own script, not reviewed by Google.)
+9) Copy the "Web app URL" (starts with https://script.google.com/macros/s/ and ends with /exec).
+10) Give the link to the skill: "here's the leaderboard link", and it rebuilds the game.
+✅ Test: play a round, type your name, click "Submit score". Your name shows on the board and a new row appears in the Scores sheet.
+
+Good to know:
+- Someone who knows code can send a fake score. If that happens, just delete the row in the sheet.
+- If you edit the code later: Deploy -> Manage deployments -> pencil ✏ -> Version: New version -> Deploy. The link stays the same.
+- This is great for small and medium games. If thousands of players hit it at the same moment, you'll need a bigger server.

@@ -1,0 +1,53 @@
+Publishing "{TITLE}" — step by step
+==========================================
+
+Files in the dist folder:
+- index.html         double-click to play the game on your computer
+- blogger_post.html  this is what you paste into Blogger
+- game.zip           for any other host (Netlify / itch.io / GitHub Pages)
+- ads.txt            (only if you added AdSense) one line for your site settings
+
+------------------------------------------
+Option 1: Blogger (free and easy)
+------------------------------------------
+1) Go to blogger.com with your Google account and create a blog if you don't have one (name + xxx.blogspot.com address).
+2) Click "+ New Post".
+3) Title: {TITLE}
+4) In the toolbar, far left, there's a pencil icon -> click it and choose "HTML view".
+5) Open blogger_post.html in any text editor (Notepad) -> Ctrl+A -> Ctrl+C -> back in Blogger paste with Ctrl+V.
+   ⚠️ Don't switch back to Compose view after pasting, the visual editor can break the code.
+6) On the right, in "Post settings": add Labels (games, online games) and a Search Description:
+   {DESC}
+7) Click Preview and play. If it works -> Publish.
+✅ If the game shows up and works with mouse and touch, you're done.
+
+Common issue: the game doesn't show on the blog's home page? That's normal, the home page shows a summary. Open the post itself.
+
+------------------------------------------
+Ads on Blogger
+------------------------------------------
+A) AdSense:
+   - In Blogger's left menu -> Earnings -> Sign up for AdSense (you must be 18+).
+   - Google reviews the blog first. It can take days or weeks and approval isn't guaranteed.
+     Pages with just a game and no real content get rejected, that's why this post includes how-to-play, tips and FAQ. Publish several games/posts before applying.
+   - After approval: in AdSense create Ad units -> Display ads -> copy your client id (ca-pub-...) and the slot number,
+     and give them to the skill so it rebuilds the post with ads.
+B) ads.txt: Settings -> Monetization -> turn on "Enable custom ads.txt" -> "Custom ads.txt" -> paste:
+   {ADS_TXT}
+C) Other networks (Adsterra / Monetag ...): use their "Banner" code only and give it to the skill. Avoid Popunder and Direct-link ads, players hate them.
+   In the network dashboard, block unsuitable ad categories (adult, gambling ...).
+
+------------------------------------------
+Option 2: Netlify Drop (your own link in a minute)
+------------------------------------------
+1) Unzip game.zip into a folder.
+2) Open app.netlify.com/drop and drag the folder onto the page.
+3) Sign up / log in for free so the link stays online -> rename it from Site configuration.
+
+------------------------------------------
+Option 3: itch.io (game platform)
+------------------------------------------
+Upload new project -> Kind of project: HTML -> upload game.zip -> tick "This file will be played in the browser"
+-> Embed options: use the game's size (e.g. 720x1280 portrait or 1280x720 landscape) or enable Click to launch in fullscreen.
+
+Last note: never use the name or characters of a famous game (Wordle, Mario...) in your game's name or domain. It can get your site taken down.
