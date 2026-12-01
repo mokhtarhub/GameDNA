@@ -45,12 +45,14 @@ GameDNA is an AI skill. It asks what game you want (type, art style, hero, how y
 ✅ You're good if you see both.
 
 ## 3) Install the skill in the Claude app
-1. Open Claude → **Settings** → **Capabilities**.
-2. Make sure **Code execution and file creation** is on. Without it Claude can't create the game files.
-3. On the same page, under **Skills** → **Upload skill** → choose `gamedna.zip` (**don't unzip it**).
-4. Check that GameDNA appears in the list and is switched on.
+1. Open the Claude app → in the left sidebar (top) click **Plugins**.
+2. Top right: **Add** → **Upload plugin**.
+3. Choose `gamedna.zip` (**don't unzip it**) → **Upload**.
+4. You'll see "**Gamedna is added and ready to use**".
+5. Start a chat **inside a folder** (pick or create a folder for your games when you open a new chat), so the game files are saved on your computer.
 
-✅ You're good if GameDNA shows up in your skills.
+✅ You're good if Gamedna shows up in your plugins.
+> If Claude says it can't create files: Settings → Capabilities → turn on **Code execution and file creation**.
 
 ## 4) The free option: OpenCode
 1. Install **Python** from [python.org/downloads](https://www.python.org/downloads/) and **tick "Add Python to PATH"** during setup.
@@ -63,8 +65,8 @@ GameDNA is an AI skill. It asks what game you want (type, art style, hero, how y
 > Free models can be slower or weaker than Claude. If something breaks, tell it exactly what happened and it will fix it.
 
 ## 5) Make your game
-1. Open a new chat and type:
-   > **Use GameDNA and make me a game**
+1. Open a new chat (inside your games folder) and type `/gamedna` then describe your idea, e.g.:
+   > **/gamedna create a simple running game like subway for me to play in my browser**
 2. The skill asks in rounds (tap an option or answer in your own words):
    - **Game type:** catch falling things / run and jump / tap to fly / something else (puzzle, memory, quiz...)
    - **Hero and world:** e.g. "a pizza box catching toppings on a rooftop"
@@ -104,8 +106,9 @@ GameDNA is an AI skill. It asks what game you want (type, art style, hero, how y
 
 ## 7) Add Adsterra ads
 Adsterra approves new sites fast (often within minutes) and doesn't require lots of traffic to start.
-1. Go to [adsterra.com](https://adsterra.com) → **Sign up** → choose **Publisher** → confirm your email.
-2. **Websites** → **ADD WEBSITE** → paste your blog link, category **Games**.
+1. Sign up as a **Publisher** with this link: **[Join Adsterra](https://beta.publishers.adsterra.com/referral/kEkTm4k8T8)** → confirm your email.
+   > This is a referral link: if you sign up with it, we may earn a small commission from Adsterra at no cost to you. You can also sign up directly at adsterra.com.
+2. **Websites** → **ADD WEBSITE** → paste your blog link → pick a category → keep **Adult ads OFF**.
 3. **+ ADD UNIT** → choose **Banner** and a size. Phone-friendly sizes:
    - above the game: **320x50** (or 468x60)
    - below the game and in the article: **300x250**
